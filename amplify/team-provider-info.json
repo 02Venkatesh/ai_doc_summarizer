@@ -1,0 +1,20 @@
+{
+  "dev": {
+    "awscloudformation": {
+      "AuthRoleName": "amplify-documentuploader-dev-ad56c-authRole",
+      "UnauthRoleArn": "arn:aws:iam::816603750771:role/amplify-documentuploader-dev-ad56c-unauthRole",
+      "AuthRoleArn": "arn:aws:iam::816603750771:role/amplify-documentuploader-dev-ad56c-authRole",
+      "Region": "ap-south-1",
+      "DeploymentBucketName": "amplify-documentuploader-dev-ad56c-deployment",
+      "UnauthRoleName": "amplify-documentuploader-dev-ad56c-unauthRole",
+      "StackName": "amplify-documentuploader-dev-ad56c",
+      "StackId": "arn:aws:cloudformation:ap-south-1:816603750771:stack/amplify-documentuploader-dev-ad56c/5e9035d0-afeb-11f0-88e2-0a781c07780f",
+      "AmplifyAppId": "d3da810bkkd60c"
+    },
+    "categories": {
+      "auth": {
+        "documentuploaderc96fd4fb": {}
+      }
+    }
+  }
+}
